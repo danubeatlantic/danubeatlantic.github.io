@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danube Atlantic | Iberia–CEE Trade &amp; Business Development</title>
+<meta name="claude:search" content="One-page company website for Danube Atlantic, a cross-border business development initiative linking Central and Eastern Europe with Spain and Portugal. Visitors read about services, ways of working, regions and partnership, and send an inquiry by email. Editorial serif headings, navy and light-blue palette, photo cards.">
+<meta name="description" content="Cross-border business development, freight coordination and customs documentation support between Central &amp; Eastern Europe and Spain &amp; Portugal.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5/700.css">
+<style>
+:root{
+  --navy:#24466f; --ink:#172536; --text:#365a80; --muted:#6b7f96;
+  --mist:#f7f8fa; --sky:#dce7f1; --line:#d8e0e9; --white:#fff;
+  --serif:"Playfair Display",Georgia,serif; --sans:"DM Sans",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--sans);color:var(--text);background:var(--white);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,calc(100% - 48px));margin:0 auto}
+section{padding:112px 0}
+.bg-mist{background:var(--mist)} .bg-sky{background:var(--sky)}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);font-weight:500;margin-bottom:22px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--navy)}
+.label{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);font-weight:500}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);font-weight:400;line-height:1.08;letter-spacing:-.01em}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--navy)}
+h1{font-size:clamp(44px,6vw,76px)}
+h2{font-size:clamp(36px,4.4vw,58px);margin-bottom:24px}
+h3{font-size:30px}
+.lead{max-width:640px;font-size:16px;color:var(--text)}
+.small{font-size:13.5px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:26px;padding:16px 20px;font-size:13px;font-weight:700;border:1px solid var(--navy);transition:.2s}
+.btn-solid{background:var(--navy);color:#fff}
+.btn-solid:hover{background:var(--ink)}
+.btn-line{color:var(--navy)}
+.btn-line:hover{background:var(--sky)}
+.link{display:inline-flex;align-items:center;gap:18px;font-size:13px;font-weight:700;color:var(--ink);padding-bottom:10px;border-bottom:1px solid var(--navy)}
+.arrow{font-weight:400}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(247,248,250,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:44px;height:44px;object-fit:contain;border-radius:50%}
+.brand-name{font-size:12.5px;letter-spacing:.22em;color:var(--ink);font-weight:700;line-height:1.3}
+.brand-name span{font-weight:400}
+.brand-sub{display:block;font-size:8.5px;letter-spacing:.16em;color:var(--muted);font-weight:500}
+.menu{display:flex;align-items:center;gap:30px;font-size:13px;color:var(--ink)}
+.menu a:hover{color:var(--navy)}
+.menu .btn{padding:11px 18px;gap:16px;font-weight:500}
+.burger{display:none;background:none;border:0;font-size:24px;color:var(--ink);cursor:pointer}
+
+/* hero */
+.hero{background:var(--mist);padding:72px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.hero h1{margin-bottom:28px}
+.hero p{max-width:540px;margin-bottom:34px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.route{font-size:11px;letter-spacing:.16em;color:var(--muted);font-weight:500}
+.hero-img{position:relative;aspect-ratio:1.15/1;overflow:hidden;background:var(--ink)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,0) 55%,rgba(23,37,54,.45))}
+.hero-cap{position:absolute;left:18px;right:18px;bottom:16px;display:flex;justify-content:space-between;z-index:2;color:#fff;font-size:10px;letter-spacing:.16em;font-weight:500}
+.strip{background:var(--navy);color:#dce7f1;padding:18px 0}
+.strip .wrap{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;font-size:11px;letter-spacing:.2em;font-weight:500}
+.strip span::before{content:"◆";font-size:7px;margin-right:14px;color:#8fb0d6;vertical-align:2px}
+
+/* opportunity */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
+.panel{padding:40px 34px 34px;position:relative}
+.panel h3{font-size:36px;margin:40px 0 18px}
+.panel p{max-width:420px;font-size:14.5px;margin-bottom:30px}
+.panel .corner{position:absolute;top:36px;right:34px;color:#a9bdd3}
+.panel.sky{background:var(--sky)} .panel.mist{background:var(--mist)}
+
+/* services */
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.card-body{padding:26px 24px 22px;display:flex;flex-direction:column;flex:1}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+.card h3{font-size:26px;margin-bottom:16px}
+.card p{font-size:14px;margin-bottom:26px}
+details{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:18px}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;padding:16px 0;font-size:13px;font-weight:700;color:var(--ink)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;font-size:18px;line-height:1;color:var(--navy)}
+details[open] summary::after{content:"–"}
+details ul{list-style:none;padding:0 0 16px}
+details li{padding:10px 0;border-top:1px dashed var(--line);font-size:13px}
+details li b{display:block;color:var(--ink);font-weight:500;margin-bottom:2px}
+.note{border-left:2px solid var(--navy);background:var(--mist);padding:14px 14px;font-size:12px;color:var(--muted);margin-bottom:18px}
+.card-foot{margin-top:auto;border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--ink)}
+.foot-note{margin-top:22px;font-size:12px;color:var(--muted)}
+
+/* options */
+.options{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
+.option{padding:36px 30px 30px;border:1px solid var(--line);display:flex;flex-direction:column}
+.option.sky{background:var(--sky);border-color:var(--sky)} .option.mist{background:var(--mist)}
+.option h3{font-size:30px;margin:18px 0 14px}
+.option p{font-size:14px}
+.option ul{list-style:none;margin:22px 0 28px 22px;font-size:13.5px;color:var(--text)}
+.option li{padding:5px 0}
+.option .fine{font-size:12px;border-top:1px solid #b9cbdc;padding-top:18px;margin-bottom:22px}
+.option .card-foot{border-color:#b9cbdc}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
+.step{background:#fff;border:1px solid var(--line);padding:32px 22px 40px}
+.step .num{font-size:11px;letter-spacing:.12em;color:var(--navy)}
+.step h3{font-size:25px;margin:22px 0 12px}
+.step p{font-size:13px}
+
+/* regions */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.reglist{margin:34px 0 30px;border-top:1px solid var(--line)}
+.reg{display:grid;grid-template-columns:32px 1fr;padding:22px 0;border-bottom:1px solid var(--line)}
+.reg .n{font-size:11px;color:var(--navy)}
+.reg h4{font-size:22px;margin-bottom:6px}
+.reg p{font-size:13px}
+.mapcard{background:var(--sky);padding:20px 22px;display:flex;flex-direction:column;min-height:440px}
+.mapcard .row{display:flex;justify-content:space-between}
+.mapcard svg{flex:1;width:100%;margin:10px 0}
+.mapcard .base{border-top:1px solid #b9cbdc;padding-top:16px}
+.disclaim{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-size:12px;color:var(--muted)}
+
+/* partner */
+.partner-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:60px;align-items:end}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:30px 0}
+.chip{background:rgba(255,255,255,.6);border:1px solid #c5d5e5;padding:14px 16px;font-size:13px;color:var(--ink)}
+.side{border-left:1px solid #b9cbdc;padding-left:30px}
+.side h3{font-size:34px;margin:18px 0 22px}
+.side p{font-size:13px;margin-bottom:6px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:80px}
+.about-grid .serif-lead{font-family:var(--serif);font-size:22px;line-height:1.45;color:var(--muted);margin:30px 0}
+.about-grid .tag{display:inline-block;border-top:1px solid var(--line);padding-top:14px;font-size:10.5px;letter-spacing:.14em;color:var(--navy);font-weight:500}
+.about-grid .copy p{font-size:15px;margin-bottom:22px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.contact-item{margin-top:28px}
+.contact-item .label{display:block;margin-bottom:6px;font-size:10px}
+.contact-item a{color:var(--ink);font-size:15px}
+.form{background:#fff;padding:30px;box-shadow:0 12px 40px rgba(23,37,54,.08)}
+.form h3{font-size:30px;margin:12px 0 24px}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form label{display:block;font-size:11px;font-weight:700;color:var(--ink);margin:12px 0 6px}
+.form input,.form select,.form textarea{width:100%;border:1px solid var(--line);padding:12px 14px;font:inherit;font-size:14px;color:var(--ink);background:#fff}
+.form textarea{min-height:110px;resize:vertical}
+.form button{margin-top:18px;width:100%;justify-content:space-between;cursor:pointer;font-family:inherit}
+.form .fine{font-size:11.5px;color:var(--muted);margin-top:12px}
+
+/* footer */
+footer{background:var(--navy);color:#dce7f1;padding:64px 0 28px}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}
+footer .brand-name,footer .brand-name span{color:#fff}
+footer .brand-sub{color:#b9d1ef}
+footer .brand img{border-radius:0;background:#fff}
+.foot p.claim{margin-top:28px;font-size:16px;max-width:280px;color:#c8d8ea}
+.foot h5{font-size:11px;letter-spacing:.2em;font-weight:500;color:#b9d1ef;margin-bottom:18px}
+.foot ul{list-style:none}
+.foot li{margin-bottom:10px;font-size:14px}
+.foot a:hover{color:#fff}
+.foot .ul{border-bottom:1px solid #b9d1ef;padding-bottom:4px}
+.copy-row{border-top:1px solid rgba(185,209,239,.3);margin-top:48px;padding-top:20px;display:flex;justify-content:space-between;font-size:12px;color:#c8d8ea;flex-wrap:wrap;gap:10px}
+
+@media (max-width:980px){
+  section{padding:80px 0}
+  .menu{display:none;position:absolute;top:76px;left:0;right:0;background:var(--mist);flex-direction:column;align-items:flex-start;padding:20px 24px 28px;gap:16px;border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .burger{display:block}
+  .hero-grid,.split,.partner-grid,.about-grid,.contact-grid,.duo,.options{grid-template-columns:1fr;gap:28px}
+  .cards3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .chips{grid-template-columns:1fr 1fr}
+  .side{border-left:0;padding-left:0;border-top:1px solid #b9cbdc;padding-top:24px}
+  .foot{grid-template-columns:1fr}
+}
+@media (max-width:560px){.steps,.chips,.form .two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand">
+      <img src="images/logo.png" alt="Danube Atlantic logo">
+      <span class="brand-name">DANUBE <span>ATLANTIC</span><span class="brand-sub">INTERNATIONAL TRADE &amp; LOGISTICS SOLUTIONS</span></span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <nav class="menu" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
+      <a href="#services">Services</a>
+      <a href="#ways">Ways to work</a>
+      <a href="#how">How we work</a>
+      <a href="#markets">Markets</a>
+      <a href="#partner">Partner with us</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="btn btn-line">Contact <span class="arrow">↗</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">International trade &amp; logistics solutions</div>
+      <h1>Connecting Markets.<br><em>Coordinating Trade.</em><br>Creating Opportunities.</h1>
+      <p>Danube Atlantic supports businesses in developing international trade opportunities between the Iberian Peninsula and Central and Eastern Europe. From business development and partner sourcing to freight coordination and customs documentation support, we help simplify cross-border business operations.</p>
+      <div class="hero-btns">
+        <a href="#services" class="btn btn-solid">Explore Our Services <span class="arrow">↘</span></a>
+        <a href="#contact" class="btn btn-line">Contact Us <span class="arrow">↗</span></a>
+      </div>
+      <div class="route">CENTRAL &amp; EASTERN EUROPE ↔ IBERIAN PENINSULA</div>
+    </div>
+    <div class="hero-img">
+      <img src="images/hero.jpg" alt="Container port at dusk with an arc of light">
+      <div class="hero-cap"><span>INTERNATIONAL FREIGHT</span><span>TRADE COORDINATION</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap"><span>BUSINESS DEVELOPMENT</span><span>FREIGHT COORDINATION</span><span>TRADE DOCUMENTATION SUPPORT</span></div></div>
+
+<section id="opportunity">
+  <div class="wrap">
+    <div class="eyebrow">The opportunity</div>
+    <h2>Your Next Business Opportunity<br><em>May Be in Another Market.</em></h2>
+    <p class="lead">Entering a new market does not always require opening an office or building an entire local team. It starts with understanding the opportunity, identifying relevant companies, and initiating the right conversations.</p>
+    <p class="small" style="max-width:640px;margin-top:16px">Danube Atlantic supports companies in exploring potential commercial relationships across two interconnected European regions.</p>
+    <div class="duo">
+      <div class="panel sky">
+        <span class="label">01 / For Iberian businesses</span><span class="corner">↗</span>
+        <h3>Look east.<br><em>Find a new fit.</em></h3>
+        <p>Explore potential buyers, distributors, sourcing opportunities, and commercial partners in Central and Eastern Europe.</p>
+        <a href="#contact" class="link">Explore New Markets <span class="arrow">→</span></a>
+      </div>
+      <div class="panel mist">
+        <span class="label">02 / For Central &amp; Eastern European businesses</span><span class="corner">↗</span>
+        <h3>Look west.<br><em>Open a conversation.</em></h3>
+        <p>Identify potential customers, distributors, and commercial opportunities in Portugal and Spain.</p>
+        <a href="#contact" class="link">Explore Iberian Opportunities <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="bg-mist">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>Three connected areas.<br><em>One cross-border perspective.</em></h2>
+    <p class="lead">Danube Atlantic connects businesses, suppliers, buyers, logistics providers and professional partners to help coordinate international trade opportunities.</p>
+    <div class="cards3">
+      <article class="card">
+        <img src="images/service-business.jpg" alt="Business meeting around a map">
+        <div class="card-body">
+          <div class="card-top"><span class="label">01 / Service area</span><span>↗</span></div>
+          <h3>International Business Development</h3>
+          <p>Identify commercial opportunities, build international partnerships and explore new markets across Central and Eastern Europe and the Iberian Peninsula.</p>
+          <details><summary>Explore 6 services</summary><ul>
+            <li><b>Market Research &amp; Opportunity Identification</b>Identify market opportunities, relevant industries, market demand and potential customers.</li>
+            <li><b>Supplier &amp; Buyer Sourcing</b>Identify manufacturers, suppliers, importers, wholesalers and distributors based on specific business requirements.</li>
+            <li><b>B2B Partner Matching</b>Connect companies with relevant commercial partners and facilitate new business relationships.</li>
+            <li><b>International Market Entry</b>Support businesses exploring new markets through local market insights, partner identification and commercial development.</li>
+            <li><b>Commercial Representation</b>Support the local promotion and development of selected products through relevant business partners, with responsibilities agreed for each project.</li>
+            <li><b>Trade Intermediation &amp; Negotiation Support</b>Facilitate commercial transactions, coordinate communication between parties and support business negotiations.</li>
+          </ul></details>
+          <a href="#contact" class="card-foot">Discuss this service area <span>↗</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/service-freight.jpg" alt="Truck and containers at a port">
+        <div class="card-body">
+          <div class="card-top"><span class="label">02 / Service area</span><span>↗</span></div>
+          <h3>International Freight &amp; Logistics Coordination</h3>
+          <p>Coordinate cross-border transportation by connecting businesses with suitable logistics providers, obtaining competitive freight quotations and supporting shipment coordination.</p>
+          <details><summary>Explore 6 services</summary><ul>
+            <li><b>Road, Sea &amp; Air Freight Coordination</b>Coordinate international transportation across road, sea and air freight networks through suitable logistics providers.</li>
+            <li><b>Freight Quotation &amp; Cost Comparison</b>Request and compare freight quotations to help clients identify competitive transportation solutions.</li>
+            <li><b>Carrier &amp; Logistics Provider Sourcing</b>Identify and connect clients with suitable transport companies, freight forwarders and logistics providers.</li>
+            <li><b>Transport Planning &amp; Incoterms Support</b>Support route planning, transportation arrangements and the selection and understanding of Incoterms® 2020 delivery conditions.</li>
+            <li><b>Shipment Tracking &amp; Coordination</b>Follow shipment progress and coordinate communication between clients, suppliers and logistics providers.</li>
+            <li><b>Transport Documentation Support</b>Assist with the coordination and preparation of relevant transport and shipping documentation.</li>
+          </ul></details>
+          <a href="#contact" class="card-foot">Discuss this service area <span>↗</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/service-customs.jpg" alt="Professional reviewing trade documents near a port">
+        <div class="card-body">
+          <div class="card-top"><span class="label">03 / Service area</span><span>↗</span></div>
+          <h3>Customs &amp; Trade Documentation Support</h3>
+          <p>Coordinate customs-related administration and trade documentation by connecting businesses with qualified customs professionals and authorized representatives.</p>
+          <details><summary>Explore 6 services</summary><ul>
+            <li><b>Customs Clearance Coordination</b>Coordinate customs clearance processes and communication between clients, customs brokers and authorized representatives.</li>
+            <li><b>Import &amp; Export Documentation Support</b>Assist with the preparation, review and coordination of import and export-related trade documentation.</li>
+            <li><b>HS Code Classification Support</b>Support the identification and preliminary verification of relevant customs tariff codes for traded products.</li>
+            <li><b>Customs Procedures &amp; Documentation Administration</b>Provide administrative assistance with EORI registration-related procedures, MRN references, EX1 documentation and other customs-related formalities.</li>
+            <li><b>Customs Broker &amp; Representative Coordination</b>Connect clients with suitable customs brokers and authorized representatives, supporting communication and coordination throughout the process.</li>
+            <li><b>Trade Documentation &amp; Compliance Support</b>Support businesses in understanding relevant documentation requirements and coordinating the information needed for international trade operations.</li>
+          </ul></details>
+          <div class="note">Coordination and administrative documentation support only. Regulated customs representation, customs declarations, tariff classification decisions and official submissions are handled by appropriately qualified and authorized professionals.</div>
+          <a href="#contact" class="card-foot">Discuss this service area <span>↗</span></a>
+        </div>
+      </article>
+    </div>
+    <p class="foot-note">All engagements are scoped individually. Introductions, transport capacity, customs outcomes and commercial results depend on third parties and are not guaranteed.</p>
+  </div>
+</section>
+
+<section id="ways">
+  <div class="wrap">
+    <div class="eyebrow">Flexible ways to work together</div>
+    <h2>One Partner. Three Service Areas.<br><em>A Complete Trade Solution.</em></h2>
+    <p class="lead">Select the level of support that fits your project. Scope, responsibilities and commercial terms are agreed before work begins.</p>
+    <div class="options">
+      <div class="option mist">
+        <span class="label">Option A / Flexible scope</span>
+        <h3>Individual Services</h3>
+        <p>Choose the specific support you need. Each service is available separately under its applicable standard pricing; scope and quote are confirmed before engagement.</p>
+        <ul><li>Market research only</li><li>Supplier or buyer sourcing</li><li>Freight coordination</li><li>Customs documentation support</li></ul>
+        <a href="#contact" class="card-foot">Tell us what you need <span>↗</span></a>
+      </div>
+      <div class="option sky">
+        <span class="label">Option B / Coordinated support</span>
+        <h3>Full-Service Trade Solution</h3>
+        <p>One central point of contact coordinates relevant stages of an international trade process across all three service areas.</p>
+        <ul><li>Identify commercial opportunities and business partners.</li><li>Coordinate commercial discussions and delivery conditions.</li><li>Organize international transportation with logistics providers.</li><li>Coordinate documentation with relevant customs partners.</li><li>Support communication throughout the transaction.</li></ul>
+        <p class="fine">The integrated package uses preferential pricing compared with purchasing the relevant services individually. Final terms depend on project scope and complexity; no fixed discount or public price is stated.</p>
+        <a href="#contact" class="card-foot">Discuss an integrated solution <span>↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="bg-mist">
+  <div class="wrap">
+    <div class="eyebrow">How we work</div>
+    <h2>From first brief<br><em>to coordinated next steps.</em></h2>
+    <p class="lead">A clear, project-led process keeps priorities, responsibilities and communication aligned.</p>
+    <div class="steps">
+      <div class="step"><span class="num">01</span><h3>Understand</h3><p>We learn about your business, requirements and objectives.</p></div>
+      <div class="step"><span class="num">02</span><h3>Identify</h3><p>We identify relevant opportunities, service providers and potential partners.</p></div>
+      <div class="step"><span class="num">03</span><h3>Coordinate</h3><p>We coordinate the necessary business, logistics and documentation processes.</p></div>
+      <div class="step"><span class="num">04</span><h3>Connect</h3><p>We bring relevant parties together and support long-term business relationships.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="markets">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="eyebrow">The regions</div>
+        <h2>Connecting Iberia with<br><em>Central and Eastern Europe.</em></h2>
+        <p class="lead">We focus on identifying potential commercial links between businesses in the Iberian Peninsula and Central and Eastern Europe.</p>
+        <div class="reglist">
+          <div class="reg"><span class="n">01</span><div><h4>Iberia</h4><p>Portugal · Spain</p></div></div>
+          <div class="reg"><span class="n">02</span><div><h4>Central &amp; Eastern Europe</h4><p>Hungary · Poland · Romania<br>Czechia · Slovakia · Slovenia<br>Croatia · Serbia · Bulgaria</p></div></div>
+        </div>
+        <a href="#contact" class="btn btn-solid">Discuss Your Target Market <span class="arrow">↗</span></a>
+      </div>
+      <div class="mapcard" aria-hidden="true">
+        <div class="row"><span class="label">Europe / Commercial links</span><span class="label">02 Regions</span></div>
+        <svg viewBox="0 0 520 320" fill="none">
+          <g stroke="#a9c1da" stroke-width="1">
+            <circle cx="130" cy="230" r="34"/><circle cx="130" cy="230" r="70"/><circle cx="130" cy="230" r="108" opacity=".5"/>
+            <circle cx="390" cy="130" r="40"/><circle cx="390" cy="130" r="82"/><circle cx="390" cy="130" r="124" opacity=".5"/>
+            <path d="M130 230 C 210 120, 320 70, 390 130" />
+            <path d="M130 230 C 230 300, 330 230, 390 130" stroke-dasharray="5 6" stroke="#6f93ba"/>
+          </g>
+          <circle cx="130" cy="230" r="8" fill="#6f93ba"/><circle cx="390" cy="130" r="8" fill="#6f93ba"/>
+          <circle cx="130" cy="230" r="16" stroke="#6f93ba"/><circle cx="390" cy="130" r="16" stroke="#6f93ba"/>
+          <text x="96" y="285" font-family="DM Sans,Arial" font-size="11" letter-spacing="2" fill="#24466f">IBERIA</text>
+          <text x="318" y="70" font-family="DM Sans,Arial" font-size="11" letter-spacing="2" fill="#24466f">CENTRAL &amp; EASTERN EUROPE</text>
+        </svg>
+        <div class="row base"><span class="label">Portugal · Spain</span><span class="label">Hungary · Poland · Romania &amp; more</span></div>
+      </div>
+    </div>
+    <p class="disclaim">Market selection depends on the product, commercial objective, potential demand, and suitability of the opportunity. Not every project is suitable for every country.</p>
+  </div>
+</section>
+
+<section id="partner" class="bg-sky">
+  <div class="wrap partner-grid">
+    <div>
+      <div class="eyebrow">Partner with us</div>
+      <h2>Build Cross-Border<br><em>Opportunities Together.</em></h2>
+      <p class="lead">Danube Atlantic is open to exploring cooperation with independent business development professionals, export consultants, commercial agents, and specialist firms interested in developing B2B opportunities between Iberia and Central and Eastern Europe.</p>
+      <p class="label" style="margin-top:34px">Potential areas of cooperation</p>
+      <div class="chips"><div class="chip">Local market knowledge</div><div class="chip">Buyer &amp; supplier identification</div><div class="chip">Targeted business development</div><div class="chip">Commercial introductions</div><div class="chip">Joint market research</div><div class="chip">Project-based cooperation</div></div>
+      <p class="lead" style="font-size:14.5px;margin-bottom:30px">We believe in practical cooperation built around complementary expertise, clear responsibilities, and aligned commercial interests. Each potential partnership is assessed individually, with scope and commercial terms agreed before work begins.</p>
+      <a href="#contact" class="btn btn-solid">Explore a Partnership <span class="arrow">↗</span></a>
+    </div>
+    <div class="side">
+      <span class="label">International / Coordinated</span>
+      <h3>Complementary<br>expertise.<br><em>Shared ambition.</em></h3>
+      <p>Project-based collaboration</p>
+      <p>No assumed exclusivity or guaranteed commissions</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="bg-mist">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow">About Danube Atlantic</div>
+      <h2>International trade,<br><em>built on connection.</em></h2>
+      <p class="serif-lead">Danube Atlantic connects Central and Eastern Europe with the Iberian Peninsula through international trade, business development and logistics coordination.</p>
+      <span class="tag">INDEPENDENT / INTERNATIONAL / CONNECTED</span>
+    </div>
+    <div class="copy" style="padding-top:12px">
+      <p>Our approach combines commercial networking, market development and international logistics coordination. We bring businesses, suppliers, buyers, logistics providers and relevant professional partners together around clear project needs.</p>
+      <p>Danube Atlantic acts as an international business intermediary and service coordinator. It does not manufacture, import, resell or hold inventory of its own.</p>
+      <p>Successful international trade takes more than identifying a buyer or supplier. It also calls for relevant connections, clear commercial arrangements and reliable coordination across the process.</p>
+      <p>Our objective is to make cross-border business development more accessible, structured and efficient for companies exploring international growth.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="bg-sky">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow">Start a conversation</div>
+      <h2>Let's Explore New<br><em>Business Opportunities Together.</em></h2>
+      <p class="lead">Whether you are looking for international business partners, exploring a new market or seeking support with cross-border logistics, we would be happy to discuss your requirements.</p>
+      <div class="contact-item"><span class="label">Email</span><a href="mailto:info@danubeatlantic.com">info@danubeatlantic.com ↗</a></div>
+      <div class="contact-item"><span class="label">Connect</span><a href="https://www.linkedin.com/company/danube-atlantic/" target="_blank" rel="noopener">Danube Atlantic on LinkedIn ↗</a></div>
+    </div>
+    <form class="form" onsubmit="return sendInquiry(event)">
+      <span class="label">Business inquiry</span>
+      <h3>Tell us what you<br>are looking to achieve.</h3>
+      <div class="two">
+        <div><label for="f-name">Name *</label><input id="f-name" required placeholder="Your name"></div>
+        <div><label for="f-company">Company</label><input id="f-company" placeholder="Company name"></div>
+        <div><label for="f-email">Email *</label><input id="f-email" type="email" required placeholder="you@company.com"></div>
+        <div><label for="f-country">Country</label><input id="f-country" placeholder="Country"></div>
+      </div>
+      <label for="f-service">Service of interest *</label>
+      <select id="f-service" required>
+        <option value="">Select a service area</option>
+        <option>International Business Development</option>
+        <option>Freight &amp; Logistics Coordination</option>
+        <option>Customs &amp; Trade Documentation Support</option>
+        <option>Full-Service Trade Solution</option>
+        <option>Other</option>
+      </select>
+      <label for="f-msg">Message *</label>
+      <textarea id="f-msg" required placeholder="Tell us briefly about your goals or requirements…"></textarea>
+      <button type="submit" class="btn btn-solid">Send Inquiry <span class="arrow">↗</span></button>
+      <p class="fine">Sending opens your email program with the inquiry addressed to info@danubeatlantic.com. Please do not include sensitive personal information.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" class="brand"><img src="images/logo.png" alt="Danube Atlantic logo"><span class="brand-name">DANUBE <span>ATLANTIC</span><span class="brand-sub">INTERNATIONAL TRADE &amp; LOGISTICS SOLUTIONS</span></span></a>
+        <p class="claim">Connecting Central and Eastern Europe with the Iberian Peninsula.</p>
+      </div>
+      <div>
+        <h5>EXPLORE</h5>
+        <ul><li><a href="#services">Services</a></li><li><a href="#ways">Ways to work</a></li><li><a href="#markets">Markets</a></li><li><a href="#how">How we work</a></li><li><a href="#partner">Partner with us</a></li><li><a href="#about">About</a></li></ul>
+      </div>
+      <div>
+        <h5>START A CONVERSATION</h5>
+        <ul><li><a href="mailto:info@danubeatlantic.com">info@danubeatlantic.com</a></li><li><a href="https://www.linkedin.com/company/danube-atlantic/" target="_blank" rel="noopener">LinkedIn ↗</a></li><li><a href="#contact" class="ul">Contact Danube Atlantic ↗</a></li></ul>
+      </div>
+    </div>
+    <div class="copy-row"><span>© 2026 Danube Atlantic. All rights reserved.</span><span>An independent cross-border business development initiative.</span></div>
+  </div>
+</footer>
+
+<script>
+function sendInquiry(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const subject='Business inquiry – '+v('f-service')+(v('f-company')?' – '+v('f-company'):'');
+  const body='Name: '+v('f-name')+'\nCompany: '+v('f-company')+'\nEmail: '+v('f-email')+'\nCountry: '+v('f-country')+'\nService of interest: '+v('f-service')+'\n\n'+v('f-msg');
+  window.location.href='mailto:info@danubeatlantic.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  return false;
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
