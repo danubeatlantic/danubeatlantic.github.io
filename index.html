@@ -36,6 +36,14 @@ h1{font-size:clamp(44px,6vw,76px)}
 h2{font-size:clamp(36px,4.4vw,58px);margin-bottom:24px}
 h3{font-size:30px}
 .lead{max-width:640px;font-size:16px;color:var(--text)}
+.sec-head{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:end}
+.sec-head h2{margin-bottom:0}
+.sec-aside{padding-bottom:8px;border-left:1px solid var(--line);padding-left:32px}
+.card-mark{height:170px;background:var(--sky);display:flex;align-items:flex-end;justify-content:space-between;padding:22px 24px;border-bottom:1px solid var(--line)}
+.card-mark span{font-family:var(--serif);font-size:64px;line-height:1;color:var(--navy)}
+.card-mark em{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--ink)}
+.about-grid .facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;border-top:1px solid var(--line);padding-top:22px;margin-top:8px}
+.about-grid .facts b{display:block;font-family:var(--serif);font-weight:400;font-size:20px;color:var(--ink);margin-top:4px}
 .small{font-size:13.5px;color:var(--muted)}
 .btn{display:inline-flex;align-items:center;gap:26px;padding:16px 20px;font-size:13px;font-weight:700;border:1px solid var(--navy);transition:.2s}
 .btn-solid{background:var(--navy);color:#fff}
@@ -179,7 +187,7 @@ footer .brand img{border-radius:0;background:#fff}
   .menu{display:none;position:absolute;top:76px;left:0;right:0;background:var(--mist);flex-direction:column;align-items:flex-start;padding:20px 24px 28px;gap:16px;border-bottom:1px solid var(--line)}
   .menu.open{display:flex}
   .burger{display:block}
-  .hero-grid,.split,.partner-grid,.about-grid,.contact-grid,.duo,.options{grid-template-columns:1fr;gap:28px}
+  .sec-head,.hero-grid,.split,.partner-grid,.about-grid,.contact-grid,.duo,.options{grid-template-columns:1fr;gap:28px}
   .cards3{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr}
   .chips{grid-template-columns:1fr 1fr}
@@ -195,7 +203,7 @@ footer .brand img{border-radius:0;background:#fff}
   <div class="wrap nav">
     <a href="#top" class="brand">
       <img src="images/logo.png" alt="Danube Atlantic logo">
-      <span class="brand-name">DANUBE <span>ATLANTIC</span><span class="brand-sub">INTERNATIONAL TRADE &amp; LOGISTICS SOLUTIONS</span></span>
+      <span class="brand-name">DANUBE <span>ATLANTIC</span><span class="brand-sub">IBERIA ↔ CENTRAL &amp; EASTERN EUROPE</span></span>
     </a>
     <button class="burger" aria-label="Menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
     <nav class="menu" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
@@ -215,9 +223,9 @@ footer .brand img{border-radius:0;background:#fff}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow">International trade &amp; logistics solutions</div>
-      <h1>Connecting Markets.<br><em>Coordinating Trade.</em><br>Creating Opportunities.</h1>
-      <p>Danube Atlantic supports businesses in developing international trade opportunities between the Iberian Peninsula and Central and Eastern Europe. From business development and partner sourcing to freight coordination and customs documentation support, we help simplify cross-border business operations.</p>
+      <div class="eyebrow">Iberia ↔ Central &amp; Eastern Europe</div>
+      <h1>Connecting Iberia<br>with Central &amp;<br><em>Eastern Europe.</em></h1>
+      <p>Danube Atlantic is an independent, Hungary-based trade intermediary. We help companies in Spain and Portugal and in Central and Eastern Europe find the right buyers, suppliers and partners in each other's markets – and coordinate the practical next steps together with trusted logistics and customs professionals.</p>
       <div class="hero-btns">
         <a href="#services" class="btn btn-solid">Explore Our Services <span class="arrow">↘</span></a>
         <a href="#contact" class="btn btn-line">Contact Us <span class="arrow">↗</span></a>
@@ -226,19 +234,19 @@ footer .brand img{border-radius:0;background:#fff}
     </div>
     <div class="hero-img">
       <img src="images/hero.jpg" alt="Container port at dusk with an arc of light">
-      <div class="hero-cap"><span>INTERNATIONAL FREIGHT</span><span>TRADE COORDINATION</span></div>
+      <div class="hero-cap"><span>IBERIA</span><span>CENTRAL &amp; EASTERN EUROPE</span></div>
     </div>
   </div>
 </section>
 
-<div class="strip"><div class="wrap"><span>BUSINESS DEVELOPMENT</span><span>FREIGHT COORDINATION</span><span>TRADE DOCUMENTATION SUPPORT</span></div></div>
+<div class="strip"><div class="wrap"><span>BUYER &amp; SUPPLIER INTRODUCTIONS</span><span>PARTNER-LED FREIGHT COORDINATION</span><span>DOCUMENTATION SUPPORT</span></div></div>
 
 <section id="opportunity">
   <div class="wrap">
-    <div class="eyebrow">The opportunity</div>
-    <h2>Your Next Business Opportunity<br><em>May Be in Another Market.</em></h2>
-    <p class="lead">Entering a new market does not always require opening an office or building an entire local team. It starts with understanding the opportunity, identifying relevant companies, and initiating the right conversations.</p>
-    <p class="small" style="max-width:640px;margin-top:16px">Danube Atlantic supports companies in exploring potential commercial relationships across two interconnected European regions.</p>
+    <div class="sec-head"><div><div class="eyebrow">The opportunity</div>
+    <h2>Your Next Business Opportunity<br><em>May Be in Another Market.</em></h2></div>
+    <div class="sec-aside"><p class="lead">Entering a new market does not always require opening an office or building an entire local team. It starts with understanding the opportunity, identifying relevant companies, and initiating the right conversations.</p>
+    <p class="small" style="max-width:640px;margin-top:16px">Danube Atlantic supports companies in exploring potential commercial relationships across two interconnected European regions.</p></div></div>
     <div class="duo">
       <div class="panel sky">
         <span class="label">01 / For Iberian businesses</span><span class="corner">↗</span>
@@ -258,12 +266,12 @@ footer .brand img{border-radius:0;background:#fff}
 
 <section id="services" class="bg-mist">
   <div class="wrap">
-    <div class="eyebrow">What we do</div>
-    <h2>Three connected areas.<br><em>One cross-border perspective.</em></h2>
-    <p class="lead">Danube Atlantic connects businesses, suppliers, buyers, logistics providers and professional partners to help coordinate international trade opportunities.</p>
+    <div class="sec-head"><div><div class="eyebrow">What we do</div>
+    <h2>Three connected areas.<br><em>One cross-border perspective.</em></h2></div>
+    <div class="sec-aside"><p class="lead">Danube Atlantic connects businesses, suppliers, buyers, logistics providers and professional partners to help coordinate international trade opportunities.</p></div></div>
     <div class="cards3">
       <article class="card">
-        <img src="images/service-business.jpg" alt="Business meeting around a map">
+        <div class="card-mark" aria-hidden="true"><span>01</span><em>Connect</em></div>
         <div class="card-body">
           <div class="card-top"><span class="label">01 / Service area</span><span>↗</span></div>
           <h3>International Business Development</h3>
@@ -280,11 +288,11 @@ footer .brand img{border-radius:0;background:#fff}
         </div>
       </article>
       <article class="card">
-        <img src="images/service-freight.jpg" alt="Truck and containers at a port">
+        <div class="card-mark" aria-hidden="true"><span>02</span><em>Move</em></div>
         <div class="card-body">
           <div class="card-top"><span class="label">02 / Service area</span><span>↗</span></div>
-          <h3>International Freight &amp; Logistics Coordination</h3>
-          <p>Coordinate cross-border transportation by connecting businesses with suitable logistics providers, obtaining competitive freight quotations and supporting shipment coordination.</p>
+          <h3>Freight Coordination with Trusted Partners</h3>
+          <p>We connect you with suitable carriers and freight forwarders, compare quotations and help coordinate shipments between Iberia and Central and Eastern Europe.</p>
           <details><summary>Explore 6 services</summary><ul>
             <li><b>Road, Sea &amp; Air Freight Coordination</b>Coordinate international transportation across road, sea and air freight networks through suitable logistics providers.</li>
             <li><b>Freight Quotation &amp; Cost Comparison</b>Request and compare freight quotations to help clients identify competitive transportation solutions.</li>
@@ -293,11 +301,12 @@ footer .brand img{border-radius:0;background:#fff}
             <li><b>Shipment Tracking &amp; Coordination</b>Follow shipment progress and coordinate communication between clients, suppliers and logistics providers.</li>
             <li><b>Transport Documentation Support</b>Assist with the coordination and preparation of relevant transport and shipping documentation.</li>
           </ul></details>
+          <div class="note">Danube Atlantic does not operate transport. Shipments are carried out by independent, licensed logistics providers.</div>
           <a href="#contact" class="card-foot">Discuss this service area <span>↗</span></a>
         </div>
       </article>
       <article class="card">
-        <img src="images/service-customs.jpg" alt="Professional reviewing trade documents near a port">
+        <div class="card-mark" aria-hidden="true"><span>03</span><em>Document</em></div>
         <div class="card-body">
           <div class="card-top"><span class="label">03 / Service area</span><span>↗</span></div>
           <h3>Customs &amp; Trade Documentation Support</h3>
@@ -321,9 +330,9 @@ footer .brand img{border-radius:0;background:#fff}
 
 <section id="ways">
   <div class="wrap">
-    <div class="eyebrow">Flexible ways to work together</div>
-    <h2>One Partner. Three Service Areas.<br><em>A Complete Trade Solution.</em></h2>
-    <p class="lead">Select the level of support that fits your project. Scope, responsibilities and commercial terms are agreed before work begins.</p>
+    <div class="sec-head"><div><div class="eyebrow">Flexible ways to work together</div>
+    <h2>One point of contact.<br><em>Support where you need it.</em></h2></div>
+    <div class="sec-aside"><p class="lead">Select the level of support that fits your project. Scope, responsibilities and commercial terms are agreed before work begins.</p></div></div>
     <div class="options">
       <div class="option mist">
         <span class="label">Option A / Flexible scope</span>
@@ -334,7 +343,7 @@ footer .brand img{border-radius:0;background:#fff}
       </div>
       <div class="option sky">
         <span class="label">Option B / Coordinated support</span>
-        <h3>Full-Service Trade Solution</h3>
+        <h3>Coordinated Trade Support</h3>
         <p>One central point of contact coordinates relevant stages of an international trade process across all three service areas.</p>
         <ul><li>Identify commercial opportunities and business partners.</li><li>Coordinate commercial discussions and delivery conditions.</li><li>Organize international transportation with logistics providers.</li><li>Coordinate documentation with relevant customs partners.</li><li>Support communication throughout the transaction.</li></ul>
         <p class="fine">The integrated package uses preferential pricing compared with purchasing the relevant services individually. Final terms depend on project scope and complexity; no fixed discount or public price is stated.</p>
@@ -346,9 +355,9 @@ footer .brand img{border-radius:0;background:#fff}
 
 <section id="how" class="bg-mist">
   <div class="wrap">
-    <div class="eyebrow">How we work</div>
-    <h2>From first brief<br><em>to coordinated next steps.</em></h2>
-    <p class="lead">A clear, project-led process keeps priorities, responsibilities and communication aligned.</p>
+    <div class="sec-head"><div><div class="eyebrow">How we work</div>
+    <h2>From first brief<br><em>to coordinated next steps.</em></h2></div>
+    <div class="sec-aside"><p class="lead">A clear, project-led process keeps priorities, responsibilities and communication aligned.</p></div></div>
     <div class="steps">
       <div class="step"><span class="num">01</span><h3>Understand</h3><p>We learn about your business, requirements and objectives.</p></div>
       <div class="step"><span class="num">02</span><h3>Identify</h3><p>We identify relevant opportunities, service providers and potential partners.</p></div>
@@ -417,14 +426,19 @@ footer .brand img{border-radius:0;background:#fff}
     <div>
       <div class="eyebrow">About Danube Atlantic</div>
       <h2>International trade,<br><em>built on connection.</em></h2>
-      <p class="serif-lead">Danube Atlantic connects Central and Eastern Europe with the Iberian Peninsula through international trade, business development and logistics coordination.</p>
-      <span class="tag">INDEPENDENT / INTERNATIONAL / CONNECTED</span>
+      <p class="serif-lead">An independent trade intermediary, founded in 2026 and based in Hungary, focused on one corridor: the Iberian Peninsula and Central and Eastern Europe.</p>
+      <div class="facts">
+        <div><span class="label">Based in</span><b>Hungary</b></div>
+        <div><span class="label">Founded</span><b>2026</b></div>
+        <div><span class="label">Focus</span><b>Iberia ↔ CEE</b></div>
+        <div><span class="label">Model</span><b>Project &amp; success-based</b></div>
+      </div>
     </div>
     <div class="copy" style="padding-top:12px">
-      <p>Our approach combines commercial networking, market development and international logistics coordination. We bring businesses, suppliers, buyers, logistics providers and relevant professional partners together around clear project needs.</p>
+      <p>Working from Central Europe in regular contact with Spanish and Portuguese companies, we know both sides of the corridor: what Iberian producers can offer the CEE markets, and what Central and Eastern European manufacturers can bring to Spain and Portugal.</p>
       <p>Danube Atlantic acts as an international business intermediary and service coordinator. It does not manufacture, import, resell or hold inventory of its own.</p>
       <p>Successful international trade takes more than identifying a buyer or supplier. It also calls for relevant connections, clear commercial arrangements and reliable coordination across the process.</p>
-      <p>Our objective is to make cross-border business development more accessible, structured and efficient for companies exploring international growth.</p>
+      <p>We work project by project, with clear terms agreed in advance – and most of our cooperation is success-based, so our interest is the same as yours: a real, lasting business relationship.</p>
     </div>
   </div>
 </section>
@@ -434,7 +448,7 @@ footer .brand img{border-radius:0;background:#fff}
     <div>
       <div class="eyebrow">Start a conversation</div>
       <h2>Let's Explore New<br><em>Business Opportunities Together.</em></h2>
-      <p class="lead">Whether you are looking for international business partners, exploring a new market or seeking support with cross-border logistics, we would be happy to discuss your requirements.</p>
+      <p class="lead">Whether you are looking for buyers or suppliers on the other side of Europe, or want to test a new market with a first shipment, we would be happy to discuss your requirements.</p>
       <div class="contact-item"><span class="label">Email</span><a href="mailto:info@danubeatlantic.com">info@danubeatlantic.com ↗</a></div>
       <div class="contact-item"><span class="label">Connect</span><a href="https://www.linkedin.com/company/danube-atlantic/" target="_blank" rel="noopener">Danube Atlantic on LinkedIn ↗</a></div>
     </div>
@@ -453,7 +467,7 @@ footer .brand img{border-radius:0;background:#fff}
         <option>International Business Development</option>
         <option>Freight &amp; Logistics Coordination</option>
         <option>Customs &amp; Trade Documentation Support</option>
-        <option>Full-Service Trade Solution</option>
+        <option>Coordinated Trade Support</option>
         <option>Other</option>
       </select>
       <label for="f-msg">Message *</label>
@@ -470,7 +484,7 @@ footer .brand img{border-radius:0;background:#fff}
   <div class="wrap">
     <div class="foot">
       <div>
-        <a href="#top" class="brand"><img src="images/logo.png" alt="Danube Atlantic logo"><span class="brand-name">DANUBE <span>ATLANTIC</span><span class="brand-sub">INTERNATIONAL TRADE &amp; LOGISTICS SOLUTIONS</span></span></a>
+        <a href="#top" class="brand"><img src="images/logo.png" alt="Danube Atlantic logo"><span class="brand-name">DANUBE <span>ATLANTIC</span><span class="brand-sub">IBERIA ↔ CENTRAL &amp; EASTERN EUROPE</span></span></a>
         <p class="claim">Connecting Central and Eastern Europe with the Iberian Peninsula.</p>
       </div>
       <div>
@@ -482,7 +496,7 @@ footer .brand img{border-radius:0;background:#fff}
         <ul><li><a href="mailto:info@danubeatlantic.com">info@danubeatlantic.com</a></li><li><a href="https://www.linkedin.com/company/danube-atlantic/" target="_blank" rel="noopener">LinkedIn ↗</a></li><li><a href="#contact" class="ul">Contact Danube Atlantic ↗</a></li></ul>
       </div>
     </div>
-    <div class="copy-row"><span>© 2026 Danube Atlantic. All rights reserved.</span><span>An independent cross-border business development initiative.</span></div>
+    <div class="copy-row"><span>© 2026 Danube Atlantic. All rights reserved.</span><span>Independent trade intermediary · Based in Hungary</span></div>
   </div>
 </footer>
 
